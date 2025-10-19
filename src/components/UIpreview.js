@@ -36,8 +36,8 @@ function UIPreview({ config }) {
   return (
     <div className="preview" style={style}>
       <div className="content" style={contentStyle}>
-        <h2>Hello There</h2>
-        <p>You can customize everything from the left panel and see changes here instantly.</p>
+        <h2>Hello</h2>
+        <p>You can customize everything from the left panel and see changes here in real time.</p>
         <button style={buttonStyle}>Get Started</button>
         <div className="images">
           <div className="img">Image 1</div>
