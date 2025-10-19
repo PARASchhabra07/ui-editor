@@ -1,23 +1,29 @@
-import logo from './logo.svg';
+import React, { useState } from 'react';
 import './App.css';
+import UIPreview from './components/UIPreview';
+import EditorPanel from './components/EditorPanel';
 
 function App() {
+  const [config, setConfig] = useState({
+    fontFamily: 'Arial',
+    fontSize: 16,
+    buttonColor: '#0066cc',
+    buttonRadius: 5,
+    spacing: 10,
+    layout: 'default'
+  });
+
+  const handleChange = (key, value) => {
+    setConfig({...config, [key]: value});
+  };
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="app">
+      <h1>UI Editor</h1>
+      <div className="container">
+        <EditorPanel config={config} onChange={handleChange} />
+        <UIPreview config={config} />
+      </div>
     </div>
   );
 }
