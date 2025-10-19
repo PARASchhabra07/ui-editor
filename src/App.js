@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import './App.css';
-import UIPreview from './components/UIPreview';
+import UIPreview from './components/UIpreview';
 import EditorPanel from './components/EditorPanel';
 
 function App() {
